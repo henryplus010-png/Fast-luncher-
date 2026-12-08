@@ -21,7 +21,9 @@ jobs:
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          cmdline-tools-version: '15859902'
 
       - name: Extract project
         run: |
@@ -42,3 +44,4 @@ jobs:
         with:
           name: FastLauncher-apk
           path: FastLauncher/app/build/outputs/apk/debug/app-debug.apk
+          
